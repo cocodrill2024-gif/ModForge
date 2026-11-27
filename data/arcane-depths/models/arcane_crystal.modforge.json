@@ -1,0 +1,24 @@
+{
+  "name": "Arcane Crystal",
+  "elements": [
+    {
+      "name": "Crystal core",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        1,
+        2,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#a777e8"
+    }
+  ]
+}

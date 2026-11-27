@@ -1,0 +1,7 @@
+{
+  "name": "Arcane Depths",
+  "id": "arcane_depths",
+  "minecraft": "1.21.1",
+  "loader": "Fabric",
+  "status": "Example configuration; compatibility not verified"
+}
